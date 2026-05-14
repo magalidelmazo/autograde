@@ -1,0 +1,19 @@
+[project]
+name = "autograde"
+version = "0.1.0"
+description = "CLI tool to check repository compliance with specified conditions"
+dependencies = []
+requires-python = ">=3.8"
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = "src"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project.scripts]
+autograde = "autograde.cli:main"
